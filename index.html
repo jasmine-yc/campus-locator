@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>校園地點查詢</title>
+</head>
+<body>
+  <h2>校園地點查詢</h2>
+
+  <input id="q" placeholder="輸入地點名稱">
+  <button onclick="find()">查詢</button>
+
+  <p id="result"></p>
+
+  <script>
+  const places = {
+    "圖書館": "在行政大樓後方，靠近操場。",
+    "福利社": "在教學樓一樓，樓梯旁。",
+    "體育館": "從校門直走到底。"
+  };
+
+  function find() {
+    const q = document.getElementById("q").value.trim();
+    const result = places[q];
+    document.getElementById("result").innerText =
+      result ?? "找不到這個地點";
+  }
+</script>
+</body>
+</html>
