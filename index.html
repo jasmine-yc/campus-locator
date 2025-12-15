@@ -7,6 +7,7 @@
 </head>
 <body>
   <h2>校園地點查詢</h2>
+  <h3>大方向：面向操場>面相操ㄔ
 
   <input id="q" placeholder="輸入地點名稱">
   <button onclick="find()">查詢</button>
@@ -15,11 +16,12 @@
 
   <script>
   const places = {
-    "圖書館": "在行政大樓後方，靠近操場。",
-    "福利社": "在教學樓一樓，樓梯旁。",
-    "體育館": "從校門直走到底。"
-  };
-
+    "圖書館": "面向操場的左邊，操場左邊，樂教館前面。",
+    "合作社": "南樓地下室。",
+    "體育館": "未填。",
+    "回收場": "未填。",
+    "操場":"校門口走到底。"
+  }
   function find() {
     const q = document.getElementById("q").value.trim();
     const result = places[q];
